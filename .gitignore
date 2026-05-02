@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Base model (download separately from HuggingFace)
+Qwen2.5-0.5B-Instruct/
+
+# Training intermediate checkpoints
+lora-finetuned/checkpoint-*/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
